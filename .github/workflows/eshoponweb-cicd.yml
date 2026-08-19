@@ -8,8 +8,9 @@ env:
   #RESOURCE-GROUP: rg-eshoponweb-NAME
   #LOCATION: westeurope
   #WEBAPP-NAME: eshoponweb-webapp-NAME
+  #LOCATION: <region>
   RESOURCE-GROUP: rg-eshoponweb
-  LOCATION: <region>
+  LOCATION: westeurope
   TEMPLATE-FILE: infra/webapp.bicep
   SUBSCRIPTION-ID: 9e2bb88d-dc1d-40e6-a584-077de6820eef
   WEBAPP-NAME: eshoponweb-webapp64273857
